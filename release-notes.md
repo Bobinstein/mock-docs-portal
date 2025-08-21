@@ -13,6 +13,18 @@ export const metadata = {
 
 Welcome to the documentation page for the AR.IO SDK release notes. Here, you will find detailed information about each version of the AR.IO SDK, including the enhancements, bug fixes, and any other changes introduced in every release. This page serves as a comprehensive resource to keep you informed about the latest developments and updates in the AR.IO SDK. For those interested in exploring the source code, each release's code is readily accessible at our GitHub repository: AR.IO SDK [change logs](https://github.com/ar-io/ar-io-sdk/blob/main/CHANGELOG.md). Stay updated with the continuous improvements and advancements in the AR.IO SDK by referring to this page for all release-related information.
 
+
+## [3.19.0](https://github.com/bobinstein/mock-sdk/compare/v3.18.1...v3.19.0) (2025-08-20)
+
+### Bug Fixes
+
+* **Bug:** fixed a big ol mutant bug ([c07aa38](https://github.com/ar-io/ar-io-sdk/commit/c07aa38b82f05bd7ce14c45ab912ac094ad1deb3))
+
+### Features
+
+* **Unified-Theory:** this sdk now has the unified theory of everything, so it can do super advanced particle physics.
+<!-- * **Change-to-trigger-gh-actions:** changed -->
+
 ## [3.18.1](https://github.com/ar-io/ar-io-sdk/compare/v3.18.0...v3.18.1) (2025-08-15)
 
 ### Bug Fixes
